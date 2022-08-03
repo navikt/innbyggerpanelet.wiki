@@ -1,8 +1,9 @@
 Innbyggerpanelet consists of several tables that enable the functionality of the application. 
 
-This diagram shows third and current iteration. 
+This ER-diagram shows the current iteration. 
 
-![Innbyggerpanelet DB drawio (4)](https://user-images.githubusercontent.com/43012250/149298023-f905769d-aeac-4df3-b195-be10578c4408.png)
+![Innbyggerpanelet ER-Diagram](https://user-images.githubusercontent.com/43012250/182607664-fd7a09c0-2d99-4750-9440-7c460214758c.png)
+
 
 **Criteria**: This table will be administrated by the research-ops team and consists of personal user traits that can be used in discovering candidates for insight work within NAV. 
 - Example: The user makes use of screen-reader software. 
@@ -14,6 +15,6 @@ This diagram shows third and current iteration.
 
 **Insight**: Defines insight work. Each work is associated with a project, and provides basic information about the work. The required criteria, consents and candidates are derived from the respective relations. 
 
-**Project**: Serves as a grouping utility for several Insights. Also includes information about which team members are participating, although this is not illustrated in the third iteration of the diagram. 
+**InsightProject**: Serves as a grouping utility for several Insights. Also includes information about which team members are participating, although this is not illustrated in the third iteration of the diagram. 
 
 **User**: Basic user information. Data such as age, experience and employment will be derived from related traits at the user´s discretion. 
